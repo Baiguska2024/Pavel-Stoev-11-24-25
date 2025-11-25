@@ -1,0 +1,164 @@
+vmuser@Ubuntu:~$ ls
+Desktop    Downloads  Music  Pictures  snap       Videos
+Documents  folder     my     Public    Templates
+vmuser@Ubuntu:~$ cd Documents
+vmuser@Ubuntu:~/Documents$ mkdir DwayneJohnson
+vmuser@Ubuntu:~/Documents$ mkdir RusselCrow
+vmuser@Ubuntu:~/Documents$ mkdir BradPit
+vmuser@Ubuntu:~/Documents$ mkdir mkdir JonnyDepp
+vmuser@Ubuntu:~/Documents$ ls
+BradPit  DwayneJohnson  JonnyDepp  mkdir  RusselCrow
+vmuser@Ubuntu:~/Documents$ cd BradPit
+vmuser@Ubuntu:~/Documents/BradPit$ cat > FightClub
+Where Brad Pit fights The Narrator in the beginning of the movie.
+vmuser@Ubuntu:~/Documents/BradPit$ cd --
+vmuser@Ubuntu:~$ ls 
+Desktop    Downloads  Music  Pictures  snap       Videos
+Documents  folder     my     Public    Templates
+vmuser@Ubuntu:~$ cd Documents
+vmuser@Ubuntu:~/Documents$ ls
+BradPit  DwayneJohnson  JonnyDepp  mkdir  RusselCrow
+vmuser@Ubuntu:~/Documents$ DwayneJohnson
+DwayneJohnson: command not found
+vmuser@Ubuntu:~/Documents$ cd DwayneJohnson
+vmuser@Ubuntu:~/Documents/DwayneJohnson$ Jumanji
+Jumanji: command not found
+vmuser@Ubuntu:~/Documents/DwayneJohnson$ cat > Jumanji
+The scene where they go into the world of the game for the first time.
+vmuser@Ubuntu:~/Documents/DwayneJohnson$ cd --
+vmuser@Ubuntu:~$ cd Documents
+vmuser@Ubuntu:~/Documents$ ls
+BradPit  DwayneJohnson  JonnyDepp  mkdir  RusselCrow
+vmuser@Ubuntu:~/Documents$ cd JonnyDepp
+vmuser@Ubuntu:~/Documents/JonnyDepp$  cat > PiratesOfTheCarribian
+The scene where Jack has a sword fight with Barbossa
+vmuser@Ubuntu:~/Documents/JonnyDepp$ cd --
+vmuser@Ubuntu:~$ cd Documents
+vmuser@Ubuntu:~/Documents$ ls 
+BradPit  DwayneJohnson  JonnyDepp  mkdir  RusselCrow
+vmuser@Ubuntu:~/Documents$ cd RusselCrow
+vmuser@Ubuntu:~/Documents/RusselCrow$ cat > Gladiator
+I havent watched it nor can i find any interesting scenes.
+vmuser@Ubuntu:~/Documents/RusselCrow$ cd--
+cd--: command not found
+vmuser@Ubuntu:~/Documents/RusselCrow$ cd --
+vmuser@Ubuntu:~$ ^[[200~sudo apt install curl
+sudo: command not found
+vmuser@Ubuntu:~$ 
+vmuser@Ubuntu:~$ sudo curl -fsSLo /usr/share/keyrings/brave-browser-archive-keyring.gpg https://brave-browser-apt-release.s3.brave.com/brave-browser-archive-keyring.gpg
+[sudo] password for vmuser: 
+12Sorry, try again.
+[sudo] password for vmuser: 
+123Sorry, try again.
+[sudo] password for vmuser: 
+1sudo: 3 incorrect password attempts
+vmuser@Ubuntu:~$ sudo apt install curl
+
+sudo curl -fsSLo /usr/share/keyrings/brave-browser-archive-keyring.gpg https://brave-browser-apt-release.s3.brave.com/brave-browser-archive-keyring.gpg
+
+sudo curl -fsSLo /etc/apt/sources.list.d/brave-browser-release.sources https://brave-browser-apt-release.s3.brave.com/brave-browser.sources
+
+sudo apt update
+
+sudo apt install brave-browser
+[sudo] password for vmuser: 
+Reading package lists... Done
+Building dependency tree... Done
+Reading state information... Done
+The following NEW packages will be installed:
+  curl
+0 upgraded, 1 newly installed, 0 to remove and 84 not upgraded.
+Need to get 226 kB of archives.
+After this operation, 534 kB of additional disk space will be used.
+Get:1 http://bg.archive.ubuntu.com/ubuntu noble-updates/main amd64 curl amd64 8.5.0-2ubuntu10.6 [226 kB]
+Fetched 226 kB in 0s (3,027 kB/s)
+Selecting previously unselected package curl.
+(Reading database ... 165649 files and directories currently installed.)
+Preparing to unpack .../curl_8.5.0-2ubuntu10.6_amd64.deb ...
+Unpacking curl (8.5.0-2ubuntu10.6) ...
+Setting up curl (8.5.0-2ubuntu10.6) ...
+Processing triggers for man-db (2.12.0-4build2) ...
+Hit:1 http://bg.archive.ubuntu.com/ubuntu noble InRelease
+Get:2 http://bg.archive.ubuntu.com/ubuntu noble-updates InRelease [126 kB]     
+Get:3 http://bg.archive.ubuntu.com/ubuntu noble-backports InRelease [126 kB]   
+Get:4 https://brave-browser-apt-release.s3.brave.com stable InRelease [7,547 B]
+Get:5 http://security.ubuntu.com/ubuntu noble-security InRelease [126 kB]      
+Get:6 http://bg.archive.ubuntu.com/ubuntu noble-updates/main amd64 Packages [1,619 kB]
+Get:7 http://bg.archive.ubuntu.com/ubuntu noble-updates/main Translation-en [303 kB]
+Get:8 http://bg.archive.ubuntu.com/ubuntu noble-updates/main amd64 Components [175 kB]
+Get:9 http://bg.archive.ubuntu.com/ubuntu noble-updates/main amd64 c-n-f Metadata [15.7 kB]
+Get:10 http://bg.archive.ubuntu.com/ubuntu noble-updates/restricted amd64 Packages [2,307 kB]
+Get:11 https://brave-browser-apt-release.s3.brave.com stable/main amd64 Packages [25.5 kB]
+Get:12 http://bg.archive.ubuntu.com/ubuntu noble-updates/restricted Translation-en [526 kB]
+Get:13 https://brave-browser-apt-release.s3.brave.com stable/main arm64 Packages [25.3 kB]
+Get:14 http://bg.archive.ubuntu.com/ubuntu noble-updates/restricted amd64 Components [212 B]
+Get:15 http://bg.archive.ubuntu.com/ubuntu noble-updates/restricted amd64 c-n-f Metadata [516 B]
+Get:16 http://bg.archive.ubuntu.com/ubuntu noble-updates/universe amd64 Packages [1,500 kB]
+Get:17 http://security.ubuntu.com/ubuntu noble-security/main amd64 Packages [1,317 kB]
+Get:18 http://bg.archive.ubuntu.com/ubuntu noble-updates/universe Translation-en [304 kB]
+Get:19 http://bg.archive.ubuntu.com/ubuntu noble-updates/universe amd64 Components [378 kB]
+Get:20 http://bg.archive.ubuntu.com/ubuntu noble-updates/universe amd64 c-n-f Metadata [31.4 kB]
+Get:21 http://bg.archive.ubuntu.com/ubuntu noble-updates/multiverse amd64 Packages [30.3 kB]
+Get:22 http://bg.archive.ubuntu.com/ubuntu noble-updates/multiverse Translation-en [5,808 B]
+Get:23 http://bg.archive.ubuntu.com/ubuntu noble-updates/multiverse amd64 Components [940 B]
+Get:24 http://bg.archive.ubuntu.com/ubuntu noble-updates/multiverse amd64 c-n-f Metadata [484 B]
+Get:25 http://bg.archive.ubuntu.com/ubuntu noble-backports/main amd64 Components [7,148 B]
+Get:26 http://bg.archive.ubuntu.com/ubuntu noble-backports/restricted amd64 Components [212 B]
+Get:27 http://bg.archive.ubuntu.com/ubuntu noble-backports/universe amd64 Components [11.0 kB]
+Get:28 http://bg.archive.ubuntu.com/ubuntu noble-backports/multiverse amd64 Components [212 B]
+Get:29 http://security.ubuntu.com/ubuntu noble-security/main Translation-en [216 kB]
+Get:30 http://security.ubuntu.com/ubuntu noble-security/main amd64 Components [21.5 kB]
+Get:31 http://security.ubuntu.com/ubuntu noble-security/main amd64 c-n-f Metadata [9,448 B]
+Get:32 http://security.ubuntu.com/ubuntu noble-security/restricted amd64 Packages [2,153 kB]
+Get:33 http://security.ubuntu.com/ubuntu noble-security/restricted Translation-en [490 kB]
+Get:34 http://security.ubuntu.com/ubuntu noble-security/restricted amd64 Components [212 B]
+Get:35 http://security.ubuntu.com/ubuntu noble-security/restricted amd64 c-n-f Metadata [500 B]
+Get:36 http://security.ubuntu.com/ubuntu noble-security/universe amd64 Packages [909 kB]
+Get:37 http://security.ubuntu.com/ubuntu noble-security/universe Translation-en [205 kB]
+Get:38 http://security.ubuntu.com/ubuntu noble-security/universe amd64 Components [52.2 kB]
+Get:39 http://security.ubuntu.com/ubuntu noble-security/universe amd64 c-n-f Metadata [19.4 kB]
+Get:40 http://security.ubuntu.com/ubuntu noble-security/multiverse amd64 Packages [27.4 kB]
+Get:41 http://security.ubuntu.com/ubuntu noble-security/multiverse Translation-en [5,956 B]
+Get:42 http://security.ubuntu.com/ubuntu noble-security/multiverse amd64 Components [208 B]
+Get:43 http://security.ubuntu.com/ubuntu noble-security/multiverse amd64 c-n-f Metadata [384 B]
+Fetched 13.1 MB in 4s (2,998 kB/s)                              
+Reading package lists... Done
+Building dependency tree... Done
+Reading state information... Done
+137 packages can be upgraded. Run 'apt list --upgradable' to see them.
+Reading package lists... Done
+Building dependency tree... Done
+Reading state information... Done
+The following additional packages will be installed:
+  brave-keyring
+The following NEW packages will be installed:
+  brave-browser brave-keyring
+0 upgraded, 2 newly installed, 0 to remove and 137 not upgraded.
+Need to get 126 MB of archives.
+After this operation, 422 MB of additional disk space will be used.
+Do you want to continue? [Y/n] y
+Get:1 https://brave-browser-apt-release.s3.brave.com stable/main amd64 brave-keyring all 1.19 [8,116 B]
+Get:2 https://brave-browser-apt-release.s3.brave.com stable/main amd64 brave-browser amd64 1.84.141 [126 MB]
+Fetched 126 MB in 12s (10.2 MB/s)                                              
+Selecting previously unselected package brave-keyring.
+(Reading database ... 165656 files and directories currently installed.)
+Preparing to unpack .../brave-keyring_1.19_all.deb ...
+Unpacking brave-keyring (1.19) ...
+Selecting previously unselected package brave-browser.
+Preparing to unpack .../brave-browser_1.84.141_amd64.deb ...
+Unpacking brave-browser (1.84.141) ...
+Setting up brave-keyring (1.19) ...
+Setting up brave-browser (1.84.141) ...
+update-alternatives: using /usr/bin/brave-browser-stable to provide /usr/bin/x-w
+ww-browser (x-www-browser) in auto mode
+update-alternatives: using /usr/bin/brave-browser-stable to provide /usr/bin/gno
+me-www-browser (gnome-www-browser) in auto mode
+update-alternatives: using /usr/bin/brave-browser-stable to provide /usr/bin/bra
+ve-browser (brave-browser) in auto mode
+Processing triggers for gnome-menus (3.36.0-1.1ubuntu3) ...
+Processing triggers for man-db (2.12.0-4build2) ...
+Processing triggers for desktop-file-utils (0.27-2build1) ...
+vmuser@Ubuntu:~$ cd Documents
+vmuser@Ubuntu:~/Documents$ mkdir Arduino
+vmuser@Ubuntu:~/Documents$ 
+
